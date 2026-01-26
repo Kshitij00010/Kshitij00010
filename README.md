@@ -39,6 +39,7 @@
 
 | 🚀 Project | 🛠️ Tech Stack | 📝 Description |
 |-----------|---------------|----------------|
+| [Clustro-Clustering College work Seamlessly](#) | `Next.js`, `Tailwind CSS`, `NeonDB`, `AWS` | Clustro is a smart campus management platform that bridges the gap between students and mentors for real-time problem solving and instant support. |
 | [Plagiarism Detection Tool](#) | `React`, `Tailwind CSS`, `MUI` | AI-powered app for real-time plagiarism checking with smooth UI. |
 | [Catalyst (SIH 2024)](#) | `HTML`, `Tailwind CSS`, `GSAP`, `JavaScript` | Smart candidate profiling system with animated UI and personalized roadmap. |
 | [Employee Management System](#) | `React`, `Tailwind CSS`, `LocalStorage` | Role-based task manager with dynamic status updates and clean design. |
