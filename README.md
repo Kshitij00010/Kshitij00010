@@ -3,7 +3,7 @@
 <h3 align="center">DevOps Engineer & Full-Stack Developer · Ahmedabad, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=DevOps+%7C+Cloud+%7C+Full-Stack+Developer;AWS+Certified+Developer+%E2%80%93+Associate;Google+Cloud+Digital+Leader;Building+scalable+apps+%26+cloud+infra;Next.js+%7C+React+%7C+Node.js+%7C+Docker+%7C+K8s" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=DevOps+%7C+Cloud+%7C+Full-Stack+Developer;AWS+Certified+Developer+%E2%80%93+Associate;Google+Cloud+Digital+Leader;Building+scalable+apps+%26+cloud+infra;Next.js+%7C+React+%7C" alt="Typing SVG" />
 </p>
 
 <p align="center">
