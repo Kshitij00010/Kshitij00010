@@ -3,11 +3,11 @@
 <h3 align="center">DevOps Engineer & Full-Stack Developer · Ahmedabad, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=DevOps+%7C+Cloud+%7C+Full-Stack+Developer;AWS+Certified+Developer+%E2%80%93+Associate;Google+Cloud+Digital+Leader;Building+scalable+apps+%26+cloud+infra;Next.js+%7C+React+%7C" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=DevOps+%7C+Cloud+%7C+Full-Stack+Developer;AWS+Certified+Developer+%E2%80%93+Associate;Google+Cloud+Digital+Leader;Building+scalable+apps+%26+cloud+infra;Next.js+%7C+React" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
+  <a href="https://github.com/ryo-ma/github-profile-trophy](https://github-profile-trophy-liard-delta.vercel.app">
     <img src="https://github-profile-trophy.vercel.app/?username=kshitij00010&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Profile Trophy" />
   </a>
 </p>
