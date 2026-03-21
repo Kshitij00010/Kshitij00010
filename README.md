@@ -20,13 +20,11 @@ I'm a **DevOps-focused Full-Stack Developer** passionate about building scalable
 
 My work spans both ends of the stack — from designing clean, performant UIs to architecting distributed systems, CI/CD pipelines, and containerised cloud deployments on AWS.
 
-- 🚀 Currently a **DevOps Intern @ Wolke K8 Solutions** — working with Kubernetes, AWS, Docker & CI/CD pipelines
-- 🌐 Previously built production web apps as a **Web Developer @ Infinuevo**
-- ☁️ **AWS Certified Developer – Associate** & **Google Cloud Digital Leader**
-- 🧩 Passionate about building scalable apps with **Next.js**, **React**, and **Node.js**
+- ☁️ Certified in **AWS** (Developer Associate + Cloud Practitioner) & **Google Cloud Digital Leader**
+- 🧩 Building scalable apps with **Next.js**, **React**, and **Node.js**
 - 🐳 Hands-on with **Docker**, **Kubernetes**, and cloud automation
+- 🎯 Exploring advanced DevOps tooling, open source, and freelance projects
 - 📍 Open to **DevOps / Cloud / Full-Stack** opportunities
-
 ---
 
 ## 🏅 Certifications
