@@ -53,26 +53,6 @@ My work spans both ends of the stack — from designing clean, performant UIs to
 
 ---
 
-## 💼 Experience
-
-### 🔧 DevOps Intern — [Wolke K8 Solutions](https://wolkek8.com)
-`Jul 2025 – Present · Hybrid`
-
-Working on Kubernetes-based cloud infrastructure, automating deployment pipelines, and managing containerised workloads. Hands-on with AWS services, Python scripting, and operational tooling across engineering teams.
-
-`Python` `AWS` `Kubernetes` `Docker` `CI/CD` `Linux`
-
----
-
-### 🌐 Web Developer — [Infinuevo](https://www.infinuevo.com)
-`May 2025 – Jul 2025 · Ahmedabad, India · On-site`
-
-Worked across the full development cycle from UI design to implementation. Converted Figma designs into responsive interfaces using Next.js. Managed CMS-backed content workflows with WordPress.
-
-`Next.js` `React.js` `Tailwind CSS` `TypeScript` `Figma` `WordPress` `Vercel`
-
----
-
 ## 🚀 Featured Projects
 
 | 🚀 Project | 🛠️ Tech Stack | 📝 Description |
@@ -86,18 +66,6 @@ Worked across the full development cycle from UI design to implementation. Conve
 
 > 🔗 *Explore more on my [portfolio](https://kshitijcodes.me) or [GitHub repos](https://github.com/Kshitij00010).*
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kshitij00010&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kshitij00010&theme=radical&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij00010&layout=compact&theme=radical&hide_border=true" width="48%" />
-</p>
 
 ---
 
