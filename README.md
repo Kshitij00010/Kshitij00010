@@ -46,9 +46,9 @@ My work spans both ends of the stack — from designing clean, performant UIs to
 |----------|-------------|
 | **Languages** | `JavaScript` `TypeScript` `Python` `C++` `PHP` `SQL` `C` |
 | **Frontend** | `Next.js` `React.js` `Tailwind CSS` `Redux Toolkit` `GSAP` `MUI` `HTML5` `CSS3` |
-| **Backend & CMS** | `Node.js` `Express.js` `Flask` `Firebase` `WordPress` `Strapi` `REST API` |
+| **Backend & CMS** | `Node.js` `Express.js` `Firebase` `WordPress` `Strapi` `REST API` |
 | **Database** | `MongoDB` `NeonDB` `SQL` |
-| **DevOps & Cloud** | `AWS` `Docker` `Kubernetes` `CI/CD` `Linux` `Vercel` |
+| **DevOps & Cloud** | `AWS` `Docker` `Terraform` `CI/CD` `Linux` `Vercel` |
 | **Tools** | `Git` `GitHub` `Figma` `VS Code` `Postman` `scikit-learn` |
 
 ---
