@@ -18,13 +18,16 @@
 
 I'm a **DevOps-focused Full-Stack Developer** passionate about building scalable cloud infrastructure and modern web applications that solve real problems.
 
-My work spans both ends of the stack — from designing clean, performant UIs to architecting distributed systems, CI/CD pipelines, and containerised cloud deployments on AWS.
+My work spans both ends of the stack — from designing clean, performant UIs to architecting distributed systems, CI/CD pipelines, and cloud deployments on AWS.
 
-- ☁️ Certified in **AWS** (Developer Associate + Cloud Practitioner) & **Google Cloud Digital Leader**
-- 🧩 Building scalable apps with **Next.js**, **React**, and **Node.js**
-- 🐳 Hands-on with **Docker**, **Kubernetes**, and cloud automation
-- 🎯 Exploring advanced DevOps tooling, open source, and freelance projects
-- 📍 Open to **DevOps / Cloud / Full-Stack** opportunities
+- ☁️ Experienced with AWS, Azure, infrastructure as code, and multi-cloud systems
+- ⚙️ Building distributed serverless workflows using Lambda, SQS, S3, EC2, and EventBridge
+- 🐍 Working with Python, TypeScript, JavaScript, PostgreSQL, MongoDB, and REST APIs
+- 🔐 Interested in cloud security, IAM, private data transfers, monitoring, and compliance
+- 🚀 Building full-stack applications with Next.js, React, Node.js, and Tailwind CSS
+- 🎓 AWS Developer Associate and Google Cloud Digital Leader certified
+- 🤝 Open to Cloud, DevOps, FinOps, backend, and full-stack opportunities
+- 📍 Based in Ahmedabad, India
 ---
 
 ## 🏅 Certifications
