@@ -23,7 +23,6 @@ My work spans both ends of the stack — from designing clean, performant UIs to
 - ☁️ Experienced with AWS, Azure, infrastructure as code, and multi-cloud systems
 - ⚙️ Building distributed serverless workflows using Lambda, SQS, S3, EC2, and EventBridge
 - 🐍 Working with Python, TypeScript, JavaScript, PostgreSQL, MongoDB, and REST APIs
-- 🔐 Interested in cloud security, IAM, private data transfers, monitoring, and compliance
 - 🚀 Building full-stack applications with Next.js, React, Node.js, and Tailwind CSS
 - 🎓 AWS Developer Associate and Google Cloud Digital Leader certified
 - 🤝 Open to Cloud, DevOps, FinOps, backend, and full-stack opportunities
