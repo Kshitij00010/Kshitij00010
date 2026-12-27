@@ -44,12 +44,16 @@ My work spans both ends of the stack — from designing clean, performant UIs to
 
 | Category | Technologies |
 |----------|-------------|
-| **Languages** | `JavaScript` `TypeScript` `Python` `C++` `PHP` `SQL` `C` |
-| **Frontend** | `Next.js` `React.js` `Tailwind CSS` `Redux Toolkit` `GSAP` `MUI` `HTML5` `CSS3` |
-| **Backend & CMS** | `Node.js` `Express.js` `Firebase` `WordPress` `Strapi` `REST API` |
-| **Database** | `MongoDB` `NeonDB` `SQL` |
-| **DevOps & Cloud** | `AWS` `Docker` `Terraform` `CI/CD` `Linux` `Vercel` |
-| **Tools** | `Git` `GitHub` `Figma` `VS Code` `Postman` `scikit-learn` |
+| **Languages** | `Python` `TypeScript` `JavaScript` `C` `C++` `SQL` |
+| **Frontend** | `Next.js` `React.js` `Tailwind CSS` `GSAP` `Framer Motion` `MUI` |
+| **Backend & APIs** | `Node.js` `Express.js` `REST APIs` `ServiceNow` |
+| **Databases** | `PostgreSQL` `MySQL` `MongoDB` |
+| **Cloud & Infrastructure** | `AWS` `Azure` `Google Cloud` `Lambda` `S3` `SQS` `EC2` `DataSync` `EventBridge` `CloudWatch` `IAM` `VPC` `CloudFormation` |
+| **Data & FinOps** | `CloudZero` `Boto3` `PyArrow` `Pandas` |
+| **DevOps & CI/CD** | `Docker` `Linux` `GitHub Actions` `Jenkins` `Azure DevOps` `CI/CD` |
+| **Tools** | `Git` `GitHub` `Postman` `Figma` `Vercel` `WordPress` |
+
+---
 
 ---
 
